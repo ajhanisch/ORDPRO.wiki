@@ -1,8 +1,8 @@
 # **CONTENTS**  
-*  [Home](https://gitlab.com/ajhanisch/ORDPRO/wikis/Home)
-*  [Setup](https://gitlab.com/ajhanisch/ORDPRO/wikis/Setup)
-*  [Features Help](https://gitlab.com/ajhanisch/ORDPRO/wikis/features)
-*  [FAQ](https://gitlab.com/ajhanisch/ORDPRO/wikis/Frequently-asked-questions)
+*  [Home](https://github.com/ajhanisch/ORDPRO/wikis/Home)
+*  [Setup](https://github.com/ajhanisch/ORDPRO/wikis/Setup)
+*  [Features Help](https://github.com/ajhanisch/ORDPRO/wikis/Features)
+*  [FAQ](https://github.com/ajhanisch/ORDPRO/wikis/FAQ)
 
 Here you will find detailed information on the CLI version and all its parameters and switches.  
   
