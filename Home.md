@@ -1,8 +1,8 @@
 # **CONTENTS**  
-*  [Setup](https://gitlab.com/ajhanisch/ORDPRO/wikis/Setup)
-*  [CLI Help](https://gitlab.com/ajhanisch/ORDPRO/wikis/Command-line-interface)
-*  [Features Help](https://gitlab.com/ajhanisch/ORDPRO/wikis/features)
-*  [FAQ](https://gitlab.com/ajhanisch/ORDPRO/wikis/Frequently-asked-questions)
+*  [Setup](https://github.com/ajhanisch/ORDPRO/wiki/Setup)
+*  [CLI Help](https://github.com/ajhanisch/ORDPRO/wikis/CLI-Help)
+*  [Features Help](https://github.com/ajhanisch/ORDPRO/wikis/Features)
+*  [FAQ](https://github.com/ajhanisch/ORDPRO/wikis/FAQ)
   
 # **WELCOME**  
   
