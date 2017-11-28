@@ -1,8 +1,8 @@
 # **CONTENTS**  
-*  [Home](https://gitlab.com/ajhanisch/ORDPRO/wikis/Home)
-*  [Setup](https://gitlab.com/ajhanisch/ORDPRO/wikis/Setup)
-*  [CLI Help](https://gitlab.com/ajhanisch/ORDPRO/wikis/Command-line-interface)
-*  [FAQ](https://gitlab.com/ajhanisch/ORDPRO/wikis/Frequently-asked-questions)
+*  [Home](https://github.com/ajhanisch/ORDPRO/wikis/Home)
+*  [Setup](https://github.com/ajhanisch/ORDPRO/wikis/Setup)
+*  [CLI Help](https://github.com/ajhanisch/ORDPRO/wikis/CLI-Help)
+*  [FAQ](https://github.com/ajhanisch/ORDPRO/wikis/FAQ)
 
 Here you will find detailed overview of the features of ORDPRO. 
 
