@@ -1,8 +1,8 @@
 # **CONTENTS**  
-*  [Home](https://gitlab.com/ajhanisch/ORDPRO/wikis/Home)
-*  [CLI Help](https://gitlab.com/ajhanisch/ORDPRO/wikis/Command-line-interface)
-*  [Features Help](https://gitlab.com/ajhanisch/ORDPRO/wikis/features)
-*  [FAQ](https://gitlab.com/ajhanisch/ORDPRO/wikis/Frequently-asked-questions)
+*  [Home](https://github.com/ajhanisch/ORDPRO/wikis/Home)
+*  [CLI Help](https://github.com/ajhanisch/ORDPRO/wikis/CLI-Help)
+*  [Features Help](https://github.com/ajhanisch/ORDPRO/wikis/Features)
+*  [FAQ](https://github.com/ajhanisch/ORDPRO/wikis/FAQ)
 
 Here you will find information on setting your machine/server up for using ORDPRO.
   
