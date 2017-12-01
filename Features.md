@@ -16,4 +16,4 @@ ORDPRO performs very detailed logging regardless of verbosity level used during 
   
 Verbosity within ORDPRO is defined by use or omission of `--verbose`. If `--verbose` is used, detailed script processing is output to screen and log file. Without `--verbose`, detailed script processing will only go to the log file. Regardless of verbosity level chosen at run time, the same detailed information will be in the log file for troubleshooting if necessary and to gain more knowledge of ORDPRO processing.   
   
-Example: `.\ORDPRO.ps1 "C:\temp\INPUT" "C:\temp\OUTPUT" --verbose`
+Example: `.\ORDPRO.ps1 --input C:\temp\INPUT --output C:\temp\OUTPUT --create --verbose`
