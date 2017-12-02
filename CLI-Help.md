@@ -9,14 +9,14 @@ Here you will find detailed information on the CLI version and all its parameter
   
 # Parameters and Switches Descriptions
 Below you will find all currently available optional and mandatory switches.
-![remove](/uploads/df404feba76e8bd9f0d4e0fb04a864dd/remove.PNG)
+
 # Most Common CLI Use
 * Non-Verbose  
-![remove](/uploads/e8fd56e3f0976cb5ac826bf0a272d5fc/remove.PNG)
+
 
 * Verbose
   * Start (partial)  
-![remove](/uploads/1089900e2557b814df64e1a8c22abce8/remove.PNG)
+
   
 # Mandatory  
 * Input directory  
@@ -31,7 +31,6 @@ Both are mandatory for proper processing or orders. Both locations do not need t
 * Version Information 
    
 Displaying ORDPRO version information is the same as most command line based scripts. Simply type `.\\ORDPRO.py --version`.
-![remove](/uploads/b0eb06fdd11eb7b1805d621949e14a79/remove.PNG)
   
 * Combine Orders  
   
