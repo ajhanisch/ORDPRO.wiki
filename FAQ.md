@@ -40,8 +40,8 @@ Designed to contain the edited and combined PERMS Integrator files, containing n
 **ORD_REGISTERS:**
 Designed to hold the original, historical orders files after they are distributed from AFCOS and processed by Ordpro. All original files will be moved here in their corresponding year after they are processed by Ordpro.  
   
-[ORD_REGISTERS Structure](https://github.com/ajhanisch/ORDPRO/tree/master/src/img/ord_registers.PNG)
-[ORD_REGISTERS Directory Contents](https://github.com/ajhanisch/ORDPRO/tree/master/src/img/ord_registers_2.PNG)
+[ORD_REGISTERS Structure](https://github.com/ajhanisch/ORDPRO/tree/master/src/img/ord_registers.PNG)  
+[ORD_REGISTERS Directory Contents](https://github.com/ajhanisch/ORDPRO/tree/master/src/img/ord_registers_2.PNG)  
   
 **UICS:** 
 Designed to contain all UICS from any/all orders processed. Within the UICS will be the same soldier directories as ORD_MANAGERS with each soldier’s orders. After any/all orders have been processed and cleaned using Ordpro, the UICS directory will contain all units in the state that have had orders for soldiers in the current year, current year minus one, and current year minus two along with the soldiers that have had their last order cut in that UIC. If any soldier’s directory does not contain orders within the above mentioned time frame, they are considered inactive and they are removed from the UICS directory. The `--cleanup` parameter will also remove any/all empty soldier or UIC directories, so if soldier or UIC directories have not had orders processed from Ordpro within the above mentioned time frame, they will be removed from the UICS directory.  
