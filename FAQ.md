@@ -4,7 +4,7 @@ Ordpro is a python script built to automate the process of dealing with orders p
 
 # **Who uses Ordpro?** 
   
-The results of Ordpro are used by every soldier in the state individually, unit administrators of every unit in the state, as well as state-level administrators. The users of Ordpro are the system administrators whom support the systems on which AFCOS and file servers hosting the output directory structure and its created orders as described in this document above.
+The results of Ordpro are used by every soldier in the state individually, unit administrators of every unit in the state, as well as state-level administrators. The users of Ordpro are the system administrators whom support the systems on which AFCOS and file servers hosting the output directory structure and its created orders as described in the **What does Ordpro actually do?** section below.
 
 # **Why would I use Ordpro?**
    
