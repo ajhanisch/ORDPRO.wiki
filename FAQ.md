@@ -52,7 +52,7 @@ Designed to contain all UICS from any/all orders processed. Within the UICS will
   
 During development, twenty-two (22) years’ worth of orders were processed with the following statistics after using the following command with years 1995 - 2017 directories containing all orders for each year as `--input`:  
 ```
-ordpro.exe --input 95-17_orders --output OUTPUT --create --combine --cleanup OUTPUT\UICS OUTPUT\ORD_MANAGERS\ORDERS_BY_SOLDIER
+ordpro.py --input 95-17_orders --output OUTPUT --create --combine --cleanup OUTPUT\UICS OUTPUT\ORD_MANAGERS\ORDERS_BY_SOLDIER
 ```
   
 | Action | Directory | Folder Count | File Count |  
