@@ -4,7 +4,7 @@ The examples within this category are used when you are looking to create orders
 * Single Directory Input  
   
 ```
-ordpro.exe --input INPUT\2017_orders --output OUTPUT --create
+ordpro.py --input INPUT\2017_orders --output OUTPUT --create
 ```  
   
 This command will process all required files within the 2017_orders directory, creating orders and the directory structure discussed above with the directory OUTPUT.  
@@ -12,7 +12,7 @@ This command will process all required files within the 2017_orders directory, c
 * Multiple Directory Input  
   
 ```
-ordpro.exe --input INPUT\2017_orders INPUT\2016_orders --output OUTPUT --create
+ordpro.py --input INPUT\2017_orders INPUT\2016_orders --output OUTPUT --create
 ```  
   
 This command will process all required files within the 2017_orders and 2016_orders directories, creating orders within the directory OUTPUT. You can pass as many directories as you would like using this same method.  
@@ -23,7 +23,7 @@ The examples within this category are used when you are looking to remove orders
 * Single Directory Input  
   
 ```
-ordpro.exe --input INPUT\2017_orders --output OUTPUT --remove
+ordpro.py --input INPUT\2017_orders --output OUTPUT --remove
 ```  
   
 This command will process all required files within the 2017_orders directory, removing orders within the OUTPUT directory.  
@@ -31,7 +31,7 @@ This command will process all required files within the 2017_orders directory, r
 * Multiple Directory Input  
   
 ```
-ordpro.exe --input INPUT\2017_orders INPUT\2016_orders --output OUTPUT --remove
+ordpro.py --input INPUT\2017_orders INPUT\2016_orders --output OUTPUT --remove
 ```  
   
 This command will process all required files within the 2017_orders and 2016_orders directories, removing orders within the directory OUTPUT. You can pass as many directories as you would like using this same method.  
@@ -42,7 +42,7 @@ The examples within this category are used when you are looking to create and co
 * Single Directory Input  
   
 ```
-ordpro.exe --input INPUT\2017_orders --output OUTPUT --create --combine
+ordpro.py --input INPUT\2017_orders --output OUTPUT --create --combine
 ```  
   
 This command will process all required files within the 2017_orders directory, creating and combining orders within the OUTPUT directory.  
@@ -50,7 +50,7 @@ This command will process all required files within the 2017_orders directory, c
 * Multiple Directory Input  
   
 ```
-ordpro.exe --input INPUT\2017_orders INPUT\2016_orders --output OUTPUT --create --combine
+ordpro.py --input INPUT\2017_orders INPUT\2016_orders --output OUTPUT --create --combine
 ```  
   
 This command will process all required files within the 2017_orders and 2016_orders directories, creating and combining orders within the directory OUTPUT. You can pass as many directories as you would like using this same method.  
@@ -70,4 +70,4 @@ If you pass OUTPUT\ORD_MANAGERS\ORDERS_BY_SOLDIER directory as `--input` the fol
   
  # **Notes**  
   
-None of the usage examples included the use of `--verbose`. If you would like to see the details of Ordpro processing during run time, simply append `--verbose` to any command you pass to Ordpro. You will see the exact information that is being logged to the log file. As mentioned before, this will cause performance speed issues depending on the amount of orders being processed. If you are processing hundreds of thousands of orders, turning detailed verbosity on will slow overall performance speed down. If you are processing a daily batch of orders processed, no performance speed issues will be experienced.
+The above examples did not utilize the --verbose LEVEL option. The verbosity of logging to log file and screen is set to info. This simply means anything considered an information or higher in the scale of [debug, info, warning, error, critical] will be seen in the log file and screen. If you wish to see more details during processing, use --verbose debug (recommended). If you wish to see only warnings or higher, use --verbose warning. Debug will show all script processing and critical will only show critical messages, typically error messages of missing files or orders or other problems encountered during processing.
