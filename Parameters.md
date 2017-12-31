@@ -46,8 +46,7 @@ Parameters within this category are used for processing of orders from their ori
 # **Auditing**  
 Parameters within this category are used for reporting and auditing the created directory structure and files after initially building processing has happened. Auditing options include those listed below.  
   
-```  
-  --cleanup \\SHARE\OUTPUT\UICS [\\SHARE\OUTPUT\UICS ...]
+  --cleanup CLEANUP [CLEANUP ...]
                         Determine inactive (retired, no longer in, etc.) and
                         active soldiers. Remove inactive orders and
                         directories. Inactive is considered SOLDIER_SSN
@@ -60,25 +59,12 @@ Parameters within this category are used for reporting and auditing the created 
                         ORD_MANAGERS\ORDERS_BY_SOLDIER is given, inactive will
                         NOT be removed and consolidation by SSN will happen.
                         You can pass UICS and ORDERS_BY_SOLDIER as input if
-                        desired.  
-  
-  --uic \\SHARE\OUTPUT\UICS
-                        Present number of UICs within output directory.  
-  
-  --soldier \\SHARE\OUTPUT\UICS
-                        Present number of soldiers within output directory.  
-  
-  --cert \\SHARE\OUTPUT\UICS
-                        Present number of certificate orders within output
-                        directory.  
-  
-  --main \\SHARE\OUTPUT\UICS
-                        Present number of non-certificate orders within output
-                        directory.  
-  
-  --report \\SHARE\OUTPUT\UICS
-                        Present number of UICs, soldiers, certificate, and
-                        main orders within output directory.
+                        desired.
+  --report {print,outfile}
+                        Calculate number of UICs, soldiers, certificate, and
+                        main orders within output directory and present
+                        accordingly. Print will show you simple numbers on
+                        screen. Outfile will put detailed results to files.
 ```  
   
 # **Searching**  
