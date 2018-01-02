@@ -46,6 +46,7 @@ Parameters within this category are used for processing of orders from their ori
 # **Auditing**  
 Parameters within this category are used for reporting and auditing the created directory structure and files after initially building processing has happened. Auditing options include those listed below.  
   
+```
   --cleanup CLEANUP [CLEANUP ...]
                         Determine inactive (retired, no longer in, etc.) and
                         active soldiers. Remove inactive orders and
