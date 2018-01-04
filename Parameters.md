@@ -73,7 +73,7 @@ Parameters within this category are used for reporting and auditing the created 
 ```  
   
 # **Searching**  
-Parameters in the category are used for searching through and performing specific actions on the orders found. Searching options include the those listed below. **Note to user: this section is still under development. The actions are not currently performing their action. I am working to get the current set of actions working as well as adding any additional actions that may be thought of down the line.**  
+Parameters in the category are used for searching through and performing specific actions on the orders found. Searching options include the those listed below.  
   
 ```  
   --path PATH [PATH ...]
