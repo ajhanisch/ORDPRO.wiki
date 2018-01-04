@@ -66,20 +66,25 @@ Parameters within this category are used for reporting and auditing the created 
                         main orders within output directory and present
                         accordingly. Print will show you simple numbers on
                         screen. Outfile will put detailed results to files.
+  --empty EMPTY [EMPTY ...]
+                        Remove empty directories from path. You can pass
+                        multiple directories [UICS and/or ORDERS_BY_SOLDIER]
+                        typically will be used.
 ```  
   
 # **Searching**  
 Parameters in the category are used for searching through and performing specific actions on the orders found. Searching options include the those listed below. **Note to user: this section is still under development. The actions are not currently performing their action. I am working to get the current set of actions working as well as adding any additional actions that may be thought of down the line.**  
   
 ```  
-  --action {remove,print,combine,move}
-                        Perform [ACTION] on results found by --search.  
-  
   --path PATH [PATH ...]
-                        Path to search for orders in. Typically .\OUTPUT\UICS.  
-  
-  --search CRITERIA [CRITERIA ...]
-                        Search for orders by name, ssn, etc. You can use
-                        multiple criteria search for. Typically by name
-                        LAST_FIRST_MI or ssn 123-45-6789.  
+                        Path to search for orders in. Typically will be
+                        looking within UICS directory.
+  --pattern PATTERN [PATTERN ...]
+                        Search for pattern or multiple patterns in --path.
+                        Typically searching for name LAST_FIRST_M___SSN
+                        pattern or ssn with 123-45-6789 pattern. You can pass
+                        multiple patterns if needed.
+  --exclude EXCLUDE [EXCLUDE ...]
+                        Exclude pattern(s) from searching. You can pass
+                        multiple exclude patterns if needed.
 ```
